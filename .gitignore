@@ -28,3 +28,6 @@ frontend/dist/
 
 # Metadados de build (instalacao editavel)
 *.egg-info/
+/docs
+CLAUDE.md
+CLAUDE.md
