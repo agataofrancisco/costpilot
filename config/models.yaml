@@ -115,3 +115,13 @@ models:
     allow_sensitive: false
     enabled: true
     prior_success: {}
+
+  - id: nvidia/nemotron-3-ultra-550b-a55b:free
+    provider: openai_compatible
+    context_window: 128000  # conservador; limite do endpoint gratuito pode variar
+    supports_json_mode: false  # o endpoint gratuito não garante response_format
+    supports_tools: false  # não verificado neste projeto
+    typical_latency_ms: 10000  # valor inicial, substituir por medição do benchmark
+    allow_sensitive: false
+    enabled: true
+    prior_success: {}
